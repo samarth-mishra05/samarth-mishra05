@@ -84,83 +84,107 @@ SamPedia is an AI-powered conversational portfolio that allows recruiters and vi
 
 <table>
 <tr>
+
+<td width="50%" align="center" valign="top">
+
+<h3>📊 HR Attrition Analytics</h3>
+
+<a href="./assets/hr-overview.webp"><img src="./assets/hr-overview.webp" width="100%" alt="HR Analytics Dashboard"/></a>
+
+</td>
+
+<td width="50%" align="center" valign="top">
+
+<h3>🏗️ Sales Data Warehouse</h3>
+
+<a href="./assets/data-architecture.webp"><img src="./assets/data-architecture.webp" width="100%" alt="Data Warehouse Architecture"/></a>
+
+</td>
+
+</tr>
+
+<tr>
+
 <td width="50%" valign="top">
 
-<h3 align="center">📊 HR Attrition Analytics</h3>
-
-<a href="./assets/hr-overview.webp">
-  <img src="./assets/hr-overview.webp" width="100%" alt="HR Analytics Dashboard"/>
-</a>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=flat-square"/>
 </p>
 
 <p>
-An end-to-end HR analytics project investigating employee attrition, identifying risk factors and supporting retention decisions through statistical analysis and interactive dashboards.
+Analysed employee attrition patterns through statistical testing, risk scoring and interactive dashboards to support data-driven retention strategies.
 </p>
 
-<h4>Key Insights</h4>
+<h4>📈 Key Insights</h4>
 
 <ul>
-  <li><b>1,470</b> employee records analysed.</li>
-  <li><b>16.12%</b> overall employee attrition.</li>
-  <li><b>2.92×</b> attrition rate among overtime employees.</li>
-  <li><b>49.45%</b> observed attrition in the high-risk segment.</li>
+<li><b>1,470</b> employee records analysed.</li>
+<li><b>16.12%</b> overall employee attrition.</li>
+<li><b>2.92×</b> attrition rate among overtime employees versus those without overtime.</li>
+<li><b>49.45%</b> attrition in the high-risk segment.</li>
 </ul>
-
-<p align="center">
-  <a href="https://github.com/samarth-mishra05/HR-Attrition-Analytics-System"><img src="https://img.shields.io/badge/View_Repository-0369A1?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
-
-<p align="center">
-  <a href="./assets/hr-overview.webp">Executive Dashboard</a>
-  ·
-  <a href="./assets/hr-risk.webp">Risk Analytics</a>
-</p>
 
 </td>
 
 <td width="50%" valign="top">
 
-<h3 align="center">🏗️ Sales Data Warehouse</h3>
-
-<a href="./assets/data-architecture.webp">
-  <img src="./assets/data-architecture.webp" width="100%" alt="Data Warehouse Architecture"/>
-</a>
-
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ETL-6D28D9?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/ETL-6D28D9?style=flat-square"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square"/>
 </p>
 
 <p>
-An automated PostgreSQL data warehouse integrating CRM and ERP data through Medallion Architecture, delivering analytics-ready datasets for business intelligence and reporting.
+Built an automated PostgreSQL data warehouse integrating CRM and ERP data through Medallion Architecture to deliver analytics-ready datasets.
 </p>
 
-<h4>Key Highlights</h4>
+<h4>⚡ Key Highlights</h4>
 
 <ul>
-  <li><b>60,398</b> sales line records processed.</li>
-  <li><b>6</b> CRM and ERP data sources integrated.</li>
-  <li><b>3-layer</b> Bronze, Silver and Gold architecture.</li>
-  <li><b>Star Schema</b> with automated ETL and quality checks.</li>
+<li><b>60,398</b> sales line records processed.</li>
+<li><b>6</b> CRM and ERP data sources integrated.</li>
+<li><b>3-layer</b> Bronze, Silver and Gold architecture.</li>
+<li><b>Star Schema</b> with automated ETL and data quality checks.</li>
 </ul>
 
-<p align="center">
-  <a href="https://github.com/samarth-mishra05/sql-data-warehouse-project"><img src="https://img.shields.io/badge/View_Repository-0369A1?style=for-the-badge&logo=github&logoColor=white"/></a>
-</p>
+</td>
 
-<p align="center">
-  <a href="./assets/data-architecture.webp">View Architecture</a>
-</p>
+</tr>
+
+<tr>
+
+<td align="center">
+
+<br>
+
+<a href="https://github.com/samarth-mishra05/HR-Attrition-Analytics-System"><img src="https://img.shields.io/badge/View_Repository-0369A1?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br><br>
+
+<a href="./assets/hr-overview.webp">Executive Dashboard</a> · <a href="./assets/hr-risk.webp">Risk Analytics</a>
+
+<br><br>
 
 </td>
+
+<td align="center">
+
+<br>
+
+<a href="https://github.com/samarth-mishra05/sql-data-warehouse-project"><img src="https://img.shields.io/badge/View_Repository-0369A1?style=for-the-badge&logo=github&logoColor=white"/></a>
+
+<br><br>
+
+<a href="./assets/data-architecture.webp">View Architecture</a>
+
+<br><br>
+
+</td>
+
 </tr>
 </table>
 

@@ -22,21 +22,23 @@
 
 I'm **Samarth Mishra**, a Computer Science Engineering undergraduate specialising in **Big Data Analytics** at Parul University.
 
-I build data pipelines, analytical dashboards and AI-powered applications that turn complex data into meaningful decisions.
+I build data pipelines, analytical dashboards and AI-powered applications. My interests lie in understanding business problems, uncovering patterns in data and developing intelligent solutions.
 
 - 🎓 **Education:** B.Tech CSE (Big Data Analytics) · 2027
 - 📊 **Focus:** Data Analytics, Analytics Engineering & Applied AI
-- 🌱 **Learning:** RAG, Vector Databases & AI Agents
-- 💼 **Availability:** Open to internships and entry-level opportunities
+- 🌱 **Currently Learning:** RAG, Vector Databases & AI Agents
+- 💼 **Open to:** Internships and entry-level opportunities in Data & AI
 - 📍 **Location:** Vadodara, India
 
 ---
 
 ## 🤖 Meet SamPedia
 
-**What if you could have a conversation with my portfolio?**
+### What if you could have a conversation with my portfolio?
 
-SamPedia is an AI-powered conversational portfolio that allows recruiters and visitors to explore my technical skills, projects, education and experience through natural language.
+I built **SamPedia**, an AI-powered portfolio assistant that lets you explore my projects, technical skills, education and experience through natural conversation.
+
+Ask about my work, explore project implementations or discover how I approach data and AI problems.
 
 <p align="center">
   <a href="https://sampedia-smoky.vercel.app/">
@@ -259,16 +261,14 @@ Built an automated PostgreSQL data warehouse integrating CRM and ERP data throug
 
 ## 🤝 Let's Connect
 
-I'm always open to discussing data-driven projects, applied AI, internship opportunities and technical collaborations.
+I'm open to internship opportunities, technical collaborations and conversations around Data Analytics, Data Engineering and Applied AI.
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/samarthmishra35/">
-    <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
+  <a href="https://www.linkedin.com/in/samarthmishra35/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"/></a>
   &nbsp;
-  <a href="https://sampedia-smoky.vercel.app/">
-    <img src="https://img.shields.io/badge/Explore_My_Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
+  <a href="./assets/Samarth_Mishra_Resume.pdf"><img src="https://img.shields.io/badge/View_Resume-059669?style=for-the-badge&logo=readme&logoColor=white"/></a>
+  &nbsp;
+  <a href="https://sampedia-smoky.vercel.app/"><img src="https://img.shields.io/badge/Interactive_Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 </p>
 
 <br>

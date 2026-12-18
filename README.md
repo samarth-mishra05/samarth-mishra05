@@ -192,46 +192,61 @@ Built an automated PostgreSQL data warehouse integrating CRM and ERP data throug
 
 ## 🛠️ Technical Skills
 
-### Programming & Databases
+### Languages & Databases
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,java,postgres,mysql&theme=dark"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge"/>
 </p>
 
-### Data Analytics & Visualisation
+### Data Analytics & Business Intelligence
 
 <p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logoColor=black"/>
-  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-</p>
-
-### Machine Learning & Applied AI
-
-<p>
-  <img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Generative_AI-6D28D9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/LLMs-0284C7?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Prompt_Engineering-4338CA?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/DAX-CA8A04?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
 </p>
 
 ### Data Engineering
 
 <p>
-  <img src="https://img.shields.io/badge/ETL-0369A1?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data_Warehousing-6D28D9?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Data_Modelling-0891B2?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ETL-0369A1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Warehousing-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Data_Modelling-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Star_Schema-4338CA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Medallion_Architecture-1D4ED8?style=for-the-badge"/>
+</p>
+
+### Machine Learning & Applied AI
+
+<p>
+<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Generative_AI-6D28D9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/LLMs-0284C7?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-4338CA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Embeddings-0891B2?style=for-the-badge"/>
 </p>
 
 ### Development, Cloud & Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=fastapi,flask,react,tailwind,aws,git,github,vscode,vercel&theme=dark"/>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"/>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Render-000000?style=for-the-badge&logo=render&logoColor=white"/>
 </p>
 
 ---

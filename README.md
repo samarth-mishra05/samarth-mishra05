@@ -26,14 +26,13 @@
 
 I'm **Samarth Mishra**, a Computer Science Engineering undergraduate specialising in **Big Data Analytics** at Parul University.
 
-I work at the intersection of data analytics, data engineering and applied artificial intelligence. I enjoy transforming raw data into actionable insights, building scalable data pipelines and developing intelligent applications.
+I build data pipelines, analytical dashboards and AI-powered applications that turn complex data into meaningful decisions.
 
-- 🎓 B.Tech CSE — Big Data Analytics | Class of 2027
-- 📊 Experienced in data analysis, statistical testing and business intelligence.
-- 🤖 Building LLM-powered applications and exploring AI Engineering.
-- 🌱 Currently exploring RAG, vector databases and AI agents.
-- 💼 Open to internship and entry-level opportunities in Data & AI.
-- 📍 Vadodara, Gujarat, India.
+- 🎓 **Education:** B.Tech CSE (Big Data Analytics) · 2027
+- 📊 **Focus:** Data Analytics, Analytics Engineering & Applied AI
+- 🌱 **Learning:** RAG, Vector Databases & AI Agents
+- 💼 **Availability:** Open to internships and entry-level opportunities
+- 📍 **Location:** Vadodara, India
 
 ---
 

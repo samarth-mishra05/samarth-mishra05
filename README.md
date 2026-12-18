@@ -82,43 +82,87 @@ SamPedia is an AI-powered conversational portfolio that allows recruiters and vi
 
 <h2 id="featured-projects">🚀 Featured Projects</h2>
 
-### 📊 HR Attrition & Employee Retention Analytics
+<table>
+<tr>
+<td width="50%" valign="top">
 
-An end-to-end HR analytics solution designed to identify employee attrition patterns, evaluate potential risk factors and support data-driven retention strategies.
+<h3 align="center">📊 HR Attrition Analytics</h3>
 
-**Key Highlights**
-
-- Analysed 1,470 employee records using Python and SQL Server.
-- Identified nearly 3× higher attrition among employees working overtime.
-- Developed a rule-based risk scoring framework identifying a segment with approximately 49% observed attrition.
-- Built interactive Power BI and Excel dashboards for executive decision-making.
-- Performed hypothesis testing using Chi-square and ANOVA.
-
-**Technologies:** Python · SQL Server · Power BI · Excel · Statistics
-
-<a href="https://github.com/samarth-mishra05/HR-Attrition-Analytics-System">
-  <img src="https://img.shields.io/badge/View_Repository-0369A1?style=for-the-badge&logo=github&logoColor=white"/>
+<a href="./assets/hr-overview.webp">
+  <img src="./assets/hr-overview.webp" width="100%" alt="HR Analytics Dashboard"/>
 </a>
 
----
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=flat-square"/>
+</p>
 
-### 🏗️ Sales Data Warehouse & Analytics Pipeline
+<p>
+An end-to-end HR analytics project investigating employee attrition, identifying risk factors and supporting retention decisions through statistical analysis and interactive dashboards.
+</p>
 
-An end-to-end data engineering project implementing a PostgreSQL data warehouse with automated ETL pipelines and dimensional modelling.
+<h4>Key Insights</h4>
 
-**Key Highlights**
+<ul>
+  <li><b>1,470</b> employee records analysed.</li>
+  <li><b>16.12%</b> overall employee attrition.</li>
+  <li><b>2.92×</b> attrition rate among overtime employees.</li>
+  <li><b>49.45%</b> observed attrition in the high-risk segment.</li>
+</ul>
 
-- Implemented Medallion Architecture across Bronze, Silver and Gold layers.
-- Automated data ingestion and transformation using Python and PostgreSQL.
-- Designed a Star Schema with fact and dimension tables.
-- Implemented data quality checks and ETL execution logging.
-- Integrated Power BI for revenue, order and sales performance analysis.
+<p align="center">
+  <a href="https://github.com/samarth-mishra05/HR-Attrition-Analytics-System"><img src="https://img.shields.io/badge/View_Repository-0369A1?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
 
-**Technologies:** Python · PostgreSQL · ETL · Data Modelling · Power BI
+<p align="center">
+  <a href="./assets/hr-overview.webp">Executive Dashboard</a>
+  ·
+  <a href="./assets/hr-risk.webp">Risk Analytics</a>
+</p>
 
-<a href="https://github.com/samarth-mishra05/sql-data-warehouse-project">
-  <img src="https://img.shields.io/badge/View_Repository-0369A1?style=for-the-badge&logo=github&logoColor=white"/>
+</td>
+
+<td width="50%" valign="top">
+
+<h3 align="center">🏗️ Sales Data Warehouse</h3>
+
+<a href="./assets/data-architecture.webp">
+  <img src="./assets/data-architecture.webp" width="100%" alt="Data Warehouse Architecture"/>
 </a>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ETL-6D28D9?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square"/>
+</p>
+
+<p>
+An automated PostgreSQL data warehouse integrating CRM and ERP data through Medallion Architecture, delivering analytics-ready datasets for business intelligence and reporting.
+</p>
+
+<h4>Key Highlights</h4>
+
+<ul>
+  <li><b>60,398</b> sales line records processed.</li>
+  <li><b>6</b> CRM and ERP data sources integrated.</li>
+  <li><b>3-layer</b> Bronze, Silver and Gold architecture.</li>
+  <li><b>Star Schema</b> with automated ETL and quality checks.</li>
+</ul>
+
+<p align="center">
+  <a href="https://github.com/samarth-mishra05/sql-data-warehouse-project"><img src="https://img.shields.io/badge/View_Repository-0369A1?style=for-the-badge&logo=github&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  <a href="./assets/data-architecture.webp">View Architecture</a>
+</p>
+
+</td>
+</tr>
+</table>
 
 ---
 

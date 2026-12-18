@@ -7,17 +7,13 @@
 <!-- SOCIAL BUTTONS -->
 
 <p align="center">
-  <a href="https://sampedia-smoky.vercel.app/">
-    <img src="https://img.shields.io/badge/Try_SamPedia-0369A1?style=for-the-badge&logo=vercel&logoColor=white" alt="SamPedia"/>
-  </a>
+  <a href="https://sampedia-smoky.vercel.app/"><img src="https://img.shields.io/badge/Try_SamPedia-0369A1?style=for-the-badge&logo=vercel&logoColor=white"/></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/samarthmishra35/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
+  <a href="https://www.linkedin.com/in/samarthmishra35/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge"/></a>
   &nbsp;
-  <a href="#featured-projects">
-    <img src="https://img.shields.io/badge/Featured_Projects-6D28D9?style=for-the-badge&logo=github&logoColor=white" alt="Projects"/>
-  </a>
+  <a href="./assets/Samarth_Mishra_Resume.pdf"><img src="https://img.shields.io/badge/View_Resume-059669?style=for-the-badge&logo=readme&logoColor=white"/></a>
+  &nbsp;
+  <a href="#featured-projects"><img src="https://img.shields.io/badge/Featured_Projects-6D28D9?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
 
 ---
